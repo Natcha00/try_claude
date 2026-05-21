@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./node_modules/.bin/tailwindcss init *)",
+      "Bash(npm install *)",
+      "Bash(npx vue-tsc *)",
+      "Bash(npm run *)",
+      "Bash(echo \"Backend PID: $!\")",
+      "Bash(sleep 4 && cat /tmp/backend.log)",
+      "Bash(kill 82931)",
+      "Bash(kill 86935)",
+      "Bash(echo \"New backend PID: $!\")",
+      "Bash(curl -s http://localhost:3001/machines)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:3001/alerts -H 'Content-Type: application/json' -d '{\"machineId\":1,\"severity\":\"high\",\"message\":\"Motor temperature exceeded 85°C threshold\"}')",
+      "Bash(curl -s -X PATCH http://localhost:3001/alerts/1/status -H 'Content-Type: application/json' -d '{\"status\":\"acknowledged\"}')",
+      "Bash(curl -s -X PATCH http://localhost:3001/alerts/1/status -H 'Content-Type: application/json' -d '{\"status\":\"open\"}')",
+      "Bash(curl -s -X PATCH http://localhost:3001/alerts/1/status -H 'Content-Type: application/json' -d '{\"status\":\"resolved\"}')",
+      "Bash(mkdir -p /Users/pinpin/Desktop/try_claude/.claude)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s -X POST http://localhost:3001/alerts -H 'Content-Type: application/json' -d '{\"machineId\":2,\"severity\":\"critical\",\"message\":\"Pressure valve failure - immediate attention required\"}')",
+      "Bash(curl -s -X POST http://localhost:3001/alerts -H 'Content-Type: application/json' -d '{\"machineId\":3,\"severity\":\"low\",\"message\":\"Lubrication level below recommended minimum\"}')",
+      "Bash(curl -s -X POST http://localhost:3001/alerts -H 'Content-Type: application/json' -d '{\"machineId\":4,\"severity\":\"medium\",\"message\":\"Vibration sensor reading outside normal range\"}')",
+      "Bash(curl -s http://localhost:3001/alerts)",
+      "Bash(python3 -c ' *)",
+      "Bash(git add *)"
+    ]
+  }
+}
